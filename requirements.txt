@@ -1,0 +1,2 @@
+# Clean Code Bot currently uses the Python standard library for runtime behavior.
+# Add provider-specific dependencies here in future iterations.
